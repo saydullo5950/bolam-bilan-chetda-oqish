@@ -1,0 +1,168 @@
+<!doctype html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#100d22" />
+  <meta name="description" content="Bolam — kelajakdagi orzularimiz sari kichik, sehrli sayohat." />
+  <title>Bolam — Our Future</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="noise" aria-hidden="true"></div>
+  <div class="ambient ambient-one" aria-hidden="true"></div>
+  <div class="ambient ambient-two" aria-hidden="true"></div>
+  <div class="stars" id="stars" aria-hidden="true"></div>
+
+  <header class="topbar" id="topbar">
+    <a class="brand" href="#home" aria-label="Bosh sahifa">
+      <span class="brand-mark">✦</span><span>BOLAM Zinnura<span class="brand-dot">.</span></span>
+    </a>
+    <div class="top-actions">
+      <span class="chapter-indicator" id="chapterIndicator">01 / 06</span>
+      <button class="sound-button" id="soundToggle" type="button" aria-pressed="false"><span class="sound-icon">♫</span><span class="sound-label">Ovoz yoqish</span></button>
+    </div>
+  </header>
+
+  <main>
+    <!-- INTRO -->
+    <section class="scene intro active" id="home" data-chapter="01">
+      <div class="intro-orbit orbit-a" aria-hidden="true"></div>
+      <div class="intro-orbit orbit-b" aria-hidden="true"></div>
+      <div class="intro-content">
+        <div class="eyebrow"><span class="eyebrow-line"></span> KICHKINA SOVG‘A, KATTA ORZULAR <span class="eyebrow-line"></span></div>
+        <div class="gift-stage" id="giftStage" aria-hidden="true">
+          <div class="gift-glow"></div>
+          <div class="gift-box">
+            <div class="gift-lid"><i></i></div>
+            <div class="gift-body"><i class="ribbon-v"></i><i class="ribbon-h"></i></div>
+            <div class="gift-bow"><i></i><i></i><b></b></div>
+          </div>
+          <span class="gift-spark spark-1">✦</span><span class="gift-spark spark-2">✧</span><span class="gift-spark spark-3">✦</span>
+        </div>
+        <p class="intro-kicker">SIZ UCHUN YARATILDI</p>
+        <h1>Bolam Zinnura, siz uchun<br><em>kichkina bir olam.</em></h1>
+        <p class="intro-copy">Bu sahifalarda shunchaki so‘zlar emas — kelajak haqidagi chiroyli orzularimiz bor.</p>
+        <button class="primary-button" id="openGift" type="button"><span>Olamga sayohatni boshlash</span><b>↗</b></button>
+        <div class="scroll-hint"><span></span> PASTGA SAYOHAT</div>
+      </div>
+      <div class="side-note">A LITTLE DREAM, A BIG JOURNEY</div>
+    </section>
+
+    <!-- PORTAL -->
+    <section class="scene portal-scene" id="portal" data-chapter="02">
+      <div class="scene-heading">
+        <p class="eyebrow">CHAPTER 02 <span>—</span> YANGI BOB</p>
+        <h2>Kelajak — biz hali<br><em>ochmagan sahifa.</em></h2>
+        <p>Bir kuni bugungi orzularimiz haqiqiy xotiralarga aylanishi mumkin.</p>
+      </div>
+      <button class="portal-button" id="enterPortal" type="button" aria-label="Portalga kirish">
+        <span class="portal-halo"></span><span class="portal-ring ring-1"></span><span class="portal-ring ring-2"></span><span class="portal-ring ring-3"></span>
+        <span class="portal-core"><span>ORZULAR<br>SARI</span><b>↗</b></span>
+        <span class="portal-orbit-dot dot-a"></span><span class="portal-orbit-dot dot-b"></span>
+      </button>
+      <p class="portal-caption">PORTALNI BOSING VA SAYOHATNI DAVOM ETTIRING</p>
+      <div class="floating-word word-one">possibility</div><div class="floating-word word-two">someday</div>
+    </section>
+
+    <!-- FLIGHT -->
+    <section class="scene flight-scene" id="flight" data-chapter="03">
+      <div class="scene-heading flight-heading">
+        <p class="eyebrow">CHAPTER 03 <span>—</span> ORZULAR SARI PARVOZ</p>
+        <h2>Bir kun kelib,<br><em>yangi manzillar sari.</em></h2>
+        <p>Bugun xaritada bir nuqta. Ertaga esa yangi imkoniyatlar eshigi.</p>
+      </div>
+      <div class="globe-wrap" aria-label="Aylanayotgan Yer shari tasviri">
+        <div class="globe-aura"></div>
+        <div class="globe">
+          <div class="globe-grid"></div><div class="continent continent-one"></div><div class="continent continent-two"></div><div class="continent continent-three"></div>
+          <span class="map-pin uz-pin"><i></i><b>UZBEKISTAN</b></span>
+          <span class="map-pin dream-pin"><i></i><b>OUR DREAMS</b></span>
+          <svg class="flight-path" viewBox="0 0 600 260" preserveAspectRatio="none" aria-hidden="true"><path d="M62 205 C170 10 380 0 536 100"/><path class="path-glow" d="M62 205 C170 10 380 0 536 100"/></svg>
+          <div class="plane">✈</div>
+        </div>
+        <div class="orbit-label label-left">01 — BOSHLANISH</div><div class="orbit-label label-right">02 — IMKONIYAT</div>
+      </div>
+      <div class="tickets">
+        <article class="ticket ticket-one"><div class="ticket-top"><span>BOARDING PASS</span><span>✦ 001</span></div><div class="ticket-route"><div><small>FROM</small><strong>UZB</strong><span>O‘zbekiston</span></div><b class="ticket-plane">✈</b><div><small>TO</small><strong>∞</strong><span>Orzularimiz</span></div></div><div class="ticket-bottom"><span>FLIGHT <b>FUTURE</b></span><span>DATE <b>ONE DAY</b></span><span>CLASS <b>DREAM</b></span></div></article>
+        <article class="ticket ticket-two"><div class="ticket-top"><span>OUR LITTLE PLAN</span><span>✧ 002</span></div><div class="ticket-quote">“Manzil muhim,<br>ammo unga eltuvchi<br><em>har bir qadam ham.</em>”</div><div class="ticket-bottom"><span>STATUS <b>IN PROGRESS</b></span><span>DESTINATION <b>NEW CHAPTER</b></span></div></article>
+      </div>
+      <button class="text-link next-scene" data-next="university" type="button">Keyingi manzil <span>→</span></button>
+    </section>
+
+    <!-- UNIVERSITY -->
+    <section class="scene university-scene" id="university" data-chapter="04">
+      <div class="scene-heading university-heading">
+        <p class="eyebrow">CHAPTER 04 <span>—</span> KELAJAKDAGI UNIVERSITET</p>
+        <h2>Bilim sari yo‘l<br><em>eng chiroyli sarguzasht.</em></h2>
+        <p>Bir kampus, yangi do‘stlar, katta maqsadlar va esda qoladigan kunlar.</p>
+      </div>
+      <div class="campus-world">
+        <div class="campus-sun"></div><div class="campus-cloud cloud-a"></div><div class="campus-cloud cloud-b"></div>
+        <div class="campus-hill hill-back"></div><div class="campus-hill hill-front"></div>
+        <div class="campus-building" id="campusBuilding">
+          <div class="building-roof"></div><div class="building-main"><div class="building-top">UNIVERSITY</div><div class="building-columns"><i></i><i></i><i></i><i></i><i></i></div><div class="building-door"></div></div>
+          <div class="building-wing wing-left"></div><div class="building-wing wing-right"></div>
+        </div>
+        <div class="campus-path"></div><div class="campus-tree tree-a"><i></i></div><div class="campus-tree tree-b"><i></i></div><div class="campus-lamp">✦</div>
+        <div class="campus-sign">A NEW CHAPTER BEGINS HERE</div>
+      </div>
+      <div class="dream-cards">
+        <button class="dream-card" type="button" data-title="Birinchi dars" data-copy="Yangi auditoriya, yangi bilimlar va o‘zimizga bo‘lgan yangi ishonch."><span class="card-icon">✧</span><small>01 / LEARN</small><strong>Birinchi dars</strong><span class="card-arrow">↗</span></button>
+        <button class="dream-card" type="button" data-title="Kutubxona kunlari" data-copy="Kitoblar, sokin muhit va maqsadlar sari tashlangan kichik qadamlar."><span class="card-icon">⌘</span><small>02 / GROW</small><strong>Kutubxona kunlari</strong><span class="card-arrow">↗</span></button>
+        <button class="dream-card" type="button" data-title="Bitiruv kuni" data-copy="Mehnat, sabr va ishonch bilan erishilgan katta natijani nishonlash."><span class="card-icon">✦</span><small>03 / ACHIEVE</small><strong>Bitiruv kuni</strong><span class="card-arrow">↗</span></button>
+      </div>
+      <div class="dream-modal" id="dreamModal" aria-hidden="true"><div class="modal-card"><button class="modal-close" id="closeDreamModal" type="button" aria-label="Yopish">×</button><span class="modal-star">✦</span><p class="eyebrow">A FUTURE MOMENT</p><h3 id="modalTitle">Birinchi dars</h3><p id="modalCopy"></p></div></div>
+      <button class="text-link next-scene" data-next="album" type="button">Xotiralar albomi <span>→</span></button>
+    </section>
+
+    <!-- ALBUM -->
+    <section class="scene album-scene" id="album" data-chapter="05">
+      <div class="scene-heading album-heading">
+        <p class="eyebrow">CHAPTER 05 <span>—</span> KELAJAK ALBOMI</p>
+        <h2>Hali yozilmagan<br><em>eng go‘zal xotiralar.</em></h2>
+        <p>Har bir sahifa — bir orzu. Sahifalarni varaqlab ko‘ring.</p>
+      </div>
+      <div class="album-layout">
+        <div class="album-book" id="albumBook">
+          <div class="book-spine"></div>
+          <div class="book-page page-left"><span class="page-number">01</span><span class="page-flower">✿</span><small>OUR STORY</small><strong>Birgalikdagi<br>orzular</strong><span class="page-script">one day, somewhere...</span></div>
+          <div class="book-page page-right" id="albumPage"><span class="page-number" id="pageNumber">02</span><div class="polaroid"><div class="polaroid-art art-city"><span>✦</span><i></i></div><small id="pageLabel">A NEW CITY</small></div><h3 id="pageTitle">Yangi shahar</h3><p id="pageText">Notanish ko‘chalar, yangi taassurotlar va katta imkoniyatlar.</p></div>
+          <div class="page-shine"></div>
+        </div>
+        <div class="album-controls"><div class="album-count"><span id="albumCurrent">01</span><i></i><span>04</span></div><div class="album-buttons"><button id="prevPage" type="button" aria-label="Oldingi sahifa" disabled>←</button><button id="nextPage" type="button" aria-label="Keyingi sahifa">→</button></div><p>ALBOMNI VARAQLANG</p></div>
+      </div>
+      <button class="text-link next-scene" data-next="garden" type="button">So‘nggi sahifa <span>→</span></button>
+    </section>
+
+    <!-- GARDEN / LETTER -->
+    <section class="scene garden-scene" id="garden" data-chapter="06">
+      <div class="garden-stars" aria-hidden="true"></div>
+      <div class="garden-content">
+        <p class="eyebrow">CHAPTER 06 <span>—</span> KICHKINA TILAKLAR BOG‘I</p>
+        <h2>Har bir orzu<br><em>bir guldan boshlanadi.</em></h2>
+        <p class="garden-instruction">Bog‘ga gul qo‘shish uchun istalgan joyga bosing.</p>
+        <div class="garden-field" id="gardenField" aria-label="Gul ekish uchun interaktiv maydon"><div class="garden-ground"></div><div class="garden-hint">✧</div></div>
+        <button class="letter-button" id="openLetter" type="button"><span>✉</span> Siz uchun maktub</button>
+      </div>
+      <footer class="final-footer"><div class="final-star">✦</div><p>THE MOST BEAUTIFUL CHAPTERS ARE YET TO COME</p><h2>Bolam<span>.</span></h2><div class="footer-rule"></div><p class="footer-small">“Eng chiroyli sahifalar hali yozilmagan...”</p><span class="to-be-continued">TO BE CONTINUED <b>∞</b></span></footer>
+      <div class="letter-overlay" id="letterOverlay" aria-hidden="true"><div class="letter-paper"><button class="letter-close" id="closeLetter" type="button" aria-label="Maktubni yopish">×</button><div class="wax-seal">✦</div><p class="eyebrow">A LETTER FOR YOU</p><h3>Bolam,</h3><p class="letter-body" id="letterBody"></p><div class="letter-sign">Samimiy tilaklar bilan <span>✧</span></div></div></div>
+    </section>
+  </main>
+
+  <nav class="chapter-nav" aria-label="Sahifalar bo‘yicha navigatsiya">
+    <button class="nav-dot active" data-target="home" type="button" aria-label="Bosh sahifa"><span>01</span></button>
+    <button class="nav-dot" data-target="portal" type="button" aria-label="Portal"><span>02</span></button>
+    <button class="nav-dot" data-target="flight" type="button" aria-label="Parvoz"><span>03</span></button>
+    <button class="nav-dot" data-target="university" type="button" aria-label="Universitet"><span>04</span></button>
+    <button class="nav-dot" data-target="album" type="button" aria-label="Albom"><span>05</span></button>
+    <button class="nav-dot" data-target="garden" type="button" aria-label="Bog‘"><span>06</span></button>
+  </nav>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="script.js"></script>
+</body>
+</html>
